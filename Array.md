@@ -1,1 +1,3 @@
 array description
+FIFO
+linear
